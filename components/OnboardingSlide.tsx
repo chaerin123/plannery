@@ -21,7 +21,7 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     alignItems: 'center',
-    paddingTop: 24,
+    paddingTop: 48,
   },
   title: {
     fontSize: 26,

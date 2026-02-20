@@ -62,7 +62,7 @@ const styles = StyleSheet.create({
   faceIcon: {
     width: 180,
     height: 180,
-    marginBottom: 20,
+    marginBottom: 32,
   },
   title: {
     fontSize: 22,
@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
   },
   footer: {
     paddingHorizontal: 24,
-    paddingBottom: 28,
+    paddingBottom: 44,
   },
   button: {
     height: 52,

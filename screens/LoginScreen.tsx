@@ -208,10 +208,10 @@ const styles = StyleSheet.create({
   },
   loginArea: {
     paddingHorizontal: 24,
-    paddingBottom: 18,
+    paddingBottom: 36,
   },
   textButton: {
-    marginTop: 8,
+    marginTop: 12,
     textAlign: 'center',
     fontSize: 15,
     color: '#6B7280',
